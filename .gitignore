@@ -1,0 +1,6 @@
+myenv/
+__pycache__/
+*.pyc
+*.pkl
+mental_health_app.db
+prediction_history.csv
